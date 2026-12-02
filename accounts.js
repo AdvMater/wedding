@@ -2,7 +2,6 @@
 window.weddingAccounts = [
   {title:'신랑측', members:[
     {role:'아버지',name:'김도형',bank:'새마을금고',number:'3827100461642'},
-    {role:'어머니',name:'최문희',bank:'토스뱅크',number:'100014857187'},
     {role:'신랑',name:'김연준',bank:'카카오뱅크',number:'3333017516157'}
   ]},
   {title:'신부측', members:[
